@@ -1,8 +1,211 @@
 {
   "version": "1.0",
   "projectId": "ascenderai",
-  "lastUpdated": "2026-09-18",
+  "lastUpdated": "2026-12-25",
   "logs": [
+    {
+      "id": "ascenderai-20261225-002",
+      "date": "2026-12-25",
+      "title": {
+        "ja": "AscenderOSの新規プロジェクトを初期構築",
+        "en": "Set Up the New AscenderOS Project"
+      },
+      "body": {
+        "ja": "AscenderOSの新規リポジトリを作成し、開発を始めるための環境を整えました。AscenderAIからの方針転換を受け、構想を実際の開発へ引き継ぐ土台を用意するためです。\n\n開発規則、資料の構成、共有する契約の置き場、ソースコード・テスト・ツールの領域、リポジトリの設定を用意しました。あわせて全体構想書を第0.4版へ更新し、AscenderAIからの移行の経緯と初期構築の到達点を記録しています。\n\n現時点は初期環境の構築までで、本体の実装は未着手です。正式な設計、ロードマップ、最初のタスクは今後決めていきます。",
+        "en": "Created the new AscenderOS repository and prepared the environment needed to begin development. Following the change of direction away from AscenderAI, the goal was to provide a foundation for carrying the concept into actual development.\n\nThe setup includes development rules, a documentation structure, a designated location for shared contracts, areas for source code, tests, and tools, and repository configuration. The overall concept document was also updated to version 0.4, recording how the project moved over from AscenderAI and what the initial setup has achieved.\n\nThe work so far covers the initial environment only, and implementation of the platform itself has not started. The formal design, roadmap, and first development tasks will be decided later."
+      },
+      "image": null,
+      "tags": [
+        "project",
+        "foundation",
+        "architecture",
+        "progress",
+        "milestone"
+      ]
+    },
+    {
+      "id": "ascenderai-20261225-001",
+      "date": "2026-12-25",
+      "title": {
+        "ja": "AscenderAIの改修からAscenderOSの新規構築へ方針を転換",
+        "en": "Shifted from Refactoring AscenderAI to Building AscenderOS as a New Project"
+      },
+      "body": {
+        "ja": "AscenderAIの既存コードを改修する方針から、新規プロジェクトAscenderOSを構築する方針へ転換しました。\n\n【背景】AscenderAIは、AIとアプリケーションが共通して使える基盤へ発展させる構想を進めてきました。この構想をAscenderOSの全体構想として整理し、12月24日から25日にかけて、AscenderAIの既存資産をAscenderOSの15の層へ対応付ける調査を行いました。対象はコード約700ファイル、約6万行です。調査した機能90項目のうち、新規開発が必要な項目が53、既存機能の拡張が必要な項目が32、そのまま流用できる見込みの項目が5でした。この数は項目数の内訳であり、開発工数や完成度を示すものではありません。\n\n【判断】AscenderAIの開発で得られた成果には、AI処理を中心に移植の候補があります。一方で、OSの共通基盤として求められる機能の多くは、新たな開発や拡張が必要です。そこでプロジェクト責任者の判断により、AscenderAIを改修し続けるのではなく、先にAscenderOS側で責務と共通の契約を定め、そのうえで必要な機能を選んで取り込む方針にしました。\n\n【今後】AscenderAIのこれまでの成果と知見は、AscenderOSの設計や機能の移植の基礎として活用します。AscenderAIのコードは、移植元および挙動を比較するための資料として保全します。AscenderAIという名前は、AscenderOS上で人と対話し、専門AIやアプリと連携する統括AIとして引き継がれます。\n\n現在は調査と構想の段階で、AscenderOSの正式な設計、機能の移植、実装は未着手です。移植の順序や技術的な構成は今後決めていきます。",
+        "en": "We changed direction: instead of continuing to modify the existing AscenderAI code, we will build AscenderOS as a new project.\n\n[Background] AscenderAI has been developed with the aim of growing into a foundation that both AI and applications can share. We organized this aim into the overall AscenderOS concept and, on December 24 and 25, surveyed how the existing AscenderAI assets map onto AscenderOS\u0027s 15 layers. The survey covered about 700 source files and roughly 60,000 lines of code. Of the 90 capability items investigated, 53 would need new development, 32 would need extension of existing functionality, and 5 were expected to be reusable as they are. These figures count items. They do not indicate development effort or completion.\n\n[Decision] The results of AscenderAI\u0027s development include candidates for porting, mainly in AI processing. At the same time, most of the functionality an OS-level common foundation requires needs new development or extension. The project lead therefore decided not to keep modifying AscenderAI. Instead, we will first define responsibilities and shared contracts on the AscenderOS side, and then select and bring in only the functionality that is needed.\n\n[Going forward] The results and knowledge gained through AscenderAI will serve as the basis for designing AscenderOS and porting functionality. The AscenderAI code is preserved as the source for porting and as a reference for comparing behavior. The AscenderAI name carries over as the lead AI within AscenderOS, which talks with users and coordinates specialized AIs and applications.\n\nThis is currently at the survey and concept stage. Formal design of AscenderOS, porting of functionality, and implementation have not started. The porting order and technical structure will be decided later."
+      },
+      "image": null,
+      "tags": [
+        "milestone",
+        "project",
+        "architecture",
+        "refactoring",
+        "progress",
+        "foundation"
+      ]
+    },
+    {
+      "id": "ascenderai-20261224-002",
+      "date": "2026-12-24",
+      "title": {
+        "ja": "AscenderOSの全体構想を策定",
+        "en": "Drafted the Overall AscenderOS Concept"
+      },
+      "body": {
+        "ja": "12月5日の基本方針を土台に、全体像を一つにまとめたAscenderOSの全体構想書を作成しました。個別の機能や実装を検討する前に、共通基盤とアプリの役割をそろえておくためです。\n\n12月24日に第0.1版を作成し、認証・セッションとデータベース管理を加えた第0.2版、責務を15の層に整理して起動・終了や運用の流れを加えた第0.3版へ、同日中に更新しました。AscenderOSは、Windows・Linuxなど既存のOS上で動く、AIとアプリケーションの共通実行基盤です。独自のカーネルは開発しません。\n\nこれは構想段階の資料であり、実装済みの機能を示すものではありません。第0.3版は、続く既存資産の調査で、AscenderAIの各機能を対応付ける基準として使われました。",
+        "en": "Building on the basic policy set on December 5, we wrote an overall concept document for AscenderOS that brings the whole picture together. The aim was to align the roles of the common foundation and the applications before examining individual features or implementations.\n\nVersion 0.1 was written on December 24. The same day it was updated to version 0.2, which added authentication, sessions, and database management, and then to version 0.3, which organizes responsibilities into 15 layers and adds the startup, shutdown, and operational flow. AscenderOS is a common execution platform for AI and applications that runs on existing operating systems such as Windows and Linux. It does not involve developing a custom kernel.\n\nThis is a concept-stage document and does not describe implemented functionality. Version 0.3 served as the reference for mapping AscenderAI's existing features in the survey that followed."
+      },
+      "image": null,
+      "tags": [
+        "architecture",
+        "project",
+        "foundation",
+        "milestone"
+      ]
+    },
+    {
+      "id": "ascenderai-20261224-001",
+      "date": "2026-12-24",
+      "title": {
+        "ja": "既存実装の事前棚卸しを完了",
+        "en": "Completed the Pre-Implementation Inventory of the Existing System"
+      },
+      "body": {
+        "ja": "既存のAscenderAIの実装を調べる事前棚卸しを完了し、人間の承認を得ました。新しい構造へ進む前に、何がどのような責任と依存関係で動いているかを把握するためです。\n\n12月5日に始めた調査を段階的に広げ、会話、AI実行、知識管理、長文入力処理、UI、共通基盤などについて、責務、依存関係、実行経路、データの保存方法、テストで守られている範囲を、実際のコードと資料から整理しました。未確認の事項や人間の判断が必要な事項は、確定事項と区別して記録しています。\n\nこの調査は静的な調査であり、設計の確定、リファクタリング、動作検証は含みません。変更前の挙動を記録する基準もまだ整っておらず、構造を変更する前の課題として残りました。",
+        "en": "Completed the pre-implementation inventory of the existing AscenderAI system and received human approval. The purpose was to understand what runs with which responsibilities and dependencies before moving to a new structure.\n\nStarting from the survey begun on December 5, we expanded it step by step and organized responsibilities, dependencies, execution paths, data storage methods, and the scope protected by tests across conversation, AI execution, knowledge management, long-input processing, the UI, and the common foundation, based on the actual code and documents. Unconfirmed items and items needing human judgment were recorded separately from confirmed findings.\n\nThis was a static survey. It does not include finalizing a design, refactoring, or behavioral verification. A baseline that records existing behavior before changes had also not yet been established, and it remained an open issue to resolve before any structural change."
+      },
+      "image": null,
+      "tags": [
+        "architecture",
+        "analysis",
+        "quality",
+        "refactoring",
+        "progress"
+      ]
+    },
+    {
+      "id": "ascenderai-20261205-002",
+      "date": "2026-12-05",
+      "title": {
+        "ja": "準OSとしての構造とCore・アプリの責務分離方針を整理",
+        "en": "Defined the Core and Application Separation for an OS-Like Platform"
+      },
+      "body": {
+        "ja": "Processor Routerの完成後、既存実装の棚卸しを進める中で、機能の置き場所や責務の分け方に整理すべき点が見つかりました。そこで12月5日、AscenderAIの全体構造に関する基本方針を整理しました。\n\nAscenderAIは、Windows・Linux上で動くAI中心の準OSを目指す方針とし、共通機能を提供する本体（Core）と、その機能をAPI経由で使う画面・CLI・各アプリを分離します。アプリ同士の連携はCoreを経由し、RAG、長文処理、レビュー・検証などの汎用機能はCore側の機能基盤として提供する構想です。OS固有の処理は専用の層へ分け、Windowsを先行して開発します。\n\nこれは構想段階の基本方針であり、実装や詳細設計が済んだことを示すものではありません。同日、開発ロードマップも改訂案としてこの方針に合わせて見直し、一度に全機能を作らず、既存基盤の安定化を優先する方針を明記しました。",
+        "en": "After the Processor Router was completed, our survey of the existing implementation showed that the placement of features and the division of responsibilities needed to be organized. On December 5, we therefore set out a basic policy for the overall structure of AscenderAI.\n\nAscenderAI aims to become an AI-centered, OS-like platform that runs on Windows and Linux. A core that provides common functionality is separated from the screens, CLI, and applications that use it through APIs. Applications cooperate through the core, and general-purpose capabilities such as RAG, long-input processing, and review and validation are planned as foundations on the core side. OS-specific processing is separated into its own layer, and Windows is developed first.\n\nThis is a concept-stage basic policy and does not mean that implementation or detailed design is complete. The same day, the development roadmap was also revised as a proposal in line with this policy, stating that existing foundations should be stabilized first rather than building every feature at once."
+      },
+      "image": null,
+      "tags": [
+        "architecture",
+        "foundation",
+        "project",
+        "refactoring",
+        "milestone"
+      ]
+    },
+    {
+      "id": "ascenderai-20261205-001",
+      "date": "2026-12-05",
+      "title": {
+        "ja": "Processor Routerを実装し長文・混合入力処理基盤を完成",
+        "en": "Completed the Long and Mixed Input Processing Foundation with the Processor Router"
+      },
+      "body": {
+        "ja": "Input Foundationの最終段階として、Chunkごとに適した処理の種類を選ぶProcessor Routerを完成させました。長文や混合入力を、内容に合った専用処理へ振り分けられるようにするためです。\n\nChunkの索引、構造ヒント、Tag・Keywordなどを根拠に処理の種類を選び、候補が競合する場合や判断できない場合は、無理に決めず判断不能として扱います。実装中の検証で、振り分けに必要な構造ヒントを供給する責務が設計から抜けていることが分かりました。そこで11月28日に設計を見直し、Scannerの解析結果を再利用して構造ヒントを判定する専用の解析処理を新設し、12月4日に実装と検証を終えました。\n\nこれによりScanner、Chunk、Tag・Keyword、Index、Routerまでの入力処理が一続きで動作するようになりました。ただし、振り分け先の専用処理、AIとの連携、サービスとしての公開は未完成で、今後の開発対象です。",
+        "en": "Completed the Processor Router, the final stage of the Input Foundation, which selects the appropriate type of processing for each chunk. The purpose is to route long and mixed input to specialized processing that suits its content.\n\nThe router chooses a processing type based on the chunk index, structure hints, tags, and keywords. When candidates conflict or no decision can be made, it does not force a choice and treats the result as undetermined. During verification, we found that the responsibility for supplying the structure hints that routing depends on was missing from the design. We revised the design on November 28, added a dedicated analysis step that reuses the Scanner's results to determine structure hints, and finished its implementation and verification on December 4.\n\nWith this, input processing now runs end to end through the Scanner, Chunk Builder, Tag / Keyword extraction, Index, and Router. The specialized processors that receive routed chunks, the AI integration, and exposure as a service are not yet complete and remain future work."
+      },
+      "image": null,
+      "tags": [
+        "input",
+        "analysis",
+        "foundation",
+        "long-context",
+        "verification",
+        "milestone"
+      ]
+    },
+    {
+      "id": "ascenderai-20261120-001",
+      "date": "2026-11-20",
+      "title": {
+        "ja": "Input Index Builderを実装",
+        "en": "Implemented the Input Index Builder"
+      },
+      "body": {
+        "ja": "ChunkとTag / Keywordの抽出結果を、後から安全に検索できるInput Indexとして構築しました。長い入力を処理する際に、必要な部分だけを探して後段へ渡せるようにするためです。\n\nChunkの順序・位置、Region、構造ヒント、Tag・Keywordなどから索引を作り、IDや位置、Tagなどで照会できるようにしました。照会結果からは根拠となるEvidenceへ辿れます。既存のInput Foundation Runtimeへ統合し、失敗や取消が起きても索引が不整合な状態にならないことも検証しています。\n\n長い入力や既存機能への影響についても性能・回帰検証を行い、次のProcessor Routerへ引き渡せる状態になりました。",
+        "en": "Built the Input Index, which makes chunks and extracted tags and keywords safely searchable later. The purpose is to let the system find only the parts it needs when processing long input and pass them to later stages.\n\nThe index is built from chunk order and position, regions, structure hints, tags, and keywords, and can be queried by ID, position, tag, and similar keys. Query results can be traced back to the supporting evidence. The index is integrated into the existing Input Foundation Runtime, and we verified that failures or cancellation do not leave it in an inconsistent state.\n\nPerformance and regression checks covered long inputs and existing functionality, and the result is ready to hand over to the Processor Router."
+      },
+      "image": null,
+      "tags": [
+        "input",
+        "foundation",
+        "search",
+        "evidence",
+        "traceability",
+        "verification"
+      ]
+    },
+    {
+      "id": "ascenderai-20261115-001",
+      "date": "2026-11-15",
+      "title": {
+        "ja": "Tag / Keyword抽出と辞書管理の初期実装を完了",
+        "en": "Completed Initial Tag / Keyword Extraction and Dictionary Management"
+      },
+      "body": {
+        "ja": "Chunkからタグ・キーワードの候補を抽出し、辞書で管理するTag / Keyword抽出基盤の初期実装を完了しました。後続のIndex作成や処理の振り分けで、内容に基づく手掛かりを使えるようにするためです。\n\n候補はC#の処理で抽出し、正規化とフィルタリングを経て、確定済みの辞書と照合します。辞書にない候補は確定扱いにせず、保留・却下の候補として原文上の根拠と出現状況を保持し、期限に応じて整理します。同じ入力を再処理しても結果が重複しない仕組み、実行上限、失敗時の扱い、ログ出力も実装しました。\n\n実際のRuntimeで確認したうえで、初期実装として承認されています。抽出対象や品質の拡張は今後の課題です。",
+        "en": "Completed the initial implementation of the Tag / Keyword extraction foundation, which extracts tag and keyword candidates from chunks and manages them with a dictionary. The purpose is to give later stages, such as indexing and routing, content-based clues to work with.\n\nCandidates are extracted by C# code, normalized and filtered, and then matched against a confirmed dictionary. Candidates not in the dictionary are not treated as confirmed. They are kept as pending or rejected candidates together with their source-text evidence and occurrence history, and are cleaned up according to expiration. We also implemented safeguards so that reprocessing the same input does not create duplicates, along with execution limits, failure handling, and logging.\n\nAfter verification on the actual Runtime, this was approved as an initial implementation. Extending the extraction targets and improving quality remain future work."
+      },
+      "image": null,
+      "tags": [
+        "input",
+        "analysis",
+        "foundation",
+        "persistence",
+        "long-context",
+        "verification"
+      ]
+    },
+    {
+      "id": "ascenderai-20261112-001",
+      "date": "2026-11-12",
+      "title": {
+        "ja": "原文を保持して安全に分割するChunk Builderを実装",
+        "en": "Implemented a Chunk Builder That Safely Splits Input While Preserving the Original Text"
+      },
+      "body": {
+        "ja": "Scannerの結果をもとに、入力を安全に分割するChunk Builderを実装・検証しました。長い入力を後段のAI処理へ渡すには、内容を欠落や重複なく、元の位置へ戻れる単位に分ける必要があるためです。\n\n見出しや空行などの構造上の境界を優先して分割し、境界候補がない場合や1つの区間が大きすぎる場合も、上限以下になるよう段階的に再分割します。各Chunkには元の文字位置と順序、分割元の情報を保持します。Scannerが不完全な結果を返した場合や失敗した場合も、原文から分割できるようにしました。分割に失敗したときは、途中までのChunkを渡さず失敗として扱います。\n\n複数種類の入力や巨大な単一行などで検証し、原文を完全に復元できること、同じ入力から同じ結果が得られることを確認しました。20万文字の単一区間も、上限以下のChunkに分割できます。実際のRuntimeでは正常系を確認し、失敗・取消の経路は主にテストで確認しています。",
+        "en": "Implemented and verified the Chunk Builder, which safely splits input based on the Scanner's results. To pass long input to later AI processing, the content has to be divided into units that lose nothing, duplicate nothing, and can be traced back to their original positions.\n\nIt splits at structural boundaries such as headings and blank lines first. When no boundary candidate exists, or a single section is too large, it splits further in stages until every chunk is within the size limit. Each chunk keeps its original character positions, its order, and information about what it was split from. If the Scanner returns an incomplete result or fails, the input can still be split directly from the original text. If splitting itself fails, partial chunks are not passed on and the failure is reported.\n\nVerification used multiple kinds of input, including very large single lines, and confirmed that the original text can be fully reconstructed and that the same input produces the same result. A single 200,000-character section can also be split into chunks within the limit. On the actual Runtime we confirmed the normal path, while failure and cancellation paths were mainly confirmed through tests."
+      },
+      "image": null,
+      "tags": [
+        "input",
+        "foundation",
+        "long-context",
+        "traceability",
+        "verification"
+      ]
+    },
+    {
+      "id": "ascenderai-20260926-001",
+      "date": "2026-09-26",
+      "title": {
+        "ja": "Scanner Runtime統合の最終検証を完了",
+        "en": "Completed Final Verification of the Scanner Runtime Integration"
+      },
+      "body": {
+        "ja": "Scanner Runtimeの最終統合確認を完了しました。長文・混合入力の解析結果を、後続のChunk Builderへ引き渡せる状態かを確認することが目的でした。\n\n9月18日までの検証に加え、実際のRuntimeの接続経路、位置情報や根拠情報の互換性、失敗・取消時の挙動、ログ・計測、性能、複数種類の入力による検証結果を設計と照合し、あらためてBuildと全テストを実行しました。新しいアルゴリズムの追加や性能チューニングは行わず、検証に限定しています。\n\nその結果、RawInputからScanResultまでのScanner Runtimeは設計どおり成立していると判定し、次のChunk Builderへ進める状態になりました。",
+        "en": "Completed the final integration check of the Scanner Runtime. The goal was to confirm that the analysis results for long and mixed input can be handed over to the Chunk Builder that follows.\n\nBuilding on the verification done through September 18, we compared the actual Runtime wiring, compatibility of position and evidence information, behavior on failure and cancellation, logging and metrics, performance, and results across multiple input types against the design, and then re-ran the build and the full test suite. No new algorithms or performance tuning were added, and the work was limited to verification.\n\nAs a result, the Scanner Runtime from RawInput to ScanResult was judged to work as designed, and development can move on to the Chunk Builder."
+      },
+      "image": null,
+      "tags": [
+        "input",
+        "scanner",
+        "runtime",
+        "verification",
+        "long-context"
+      ]
+    },
     {
       "id": "ascenderai-20260918-001",
       "date": "2026-09-18",
